@@ -1,0 +1,17 @@
+{
+  "name": "凡溯",
+  "short_name": "凡溯",
+  "description": "关于历史、哲学与科技的长期知识项目。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f9f6ee",
+  "theme_color": "#f9f6ee",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
